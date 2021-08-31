@@ -120,7 +120,7 @@ Quais soluções propostas para o problema?>
 
 | **Descrição da Necessidade (Problema)** | **Solução  Atual** | **Solução Proposta** |
 | --------------------------------------------------- | ----------------------------- | -------------------------------- |
-|                                                     |                               |                                  |
+| A necessidade de ter um banco de questões para popular o sistema                                                    | Acumular questões retiradas de bancas aplicadoras de concursos                              |  Inserir manualmente as questões no banco de dados do sistema                                |
 |                                                     |                               |                                  |
 
 
