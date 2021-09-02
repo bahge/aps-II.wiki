@@ -32,9 +32,10 @@ O detalhamento de como o **Ask me** suprirá estas necessidades será realizado 
 
 ## 1.1. Visão estratégica
 
-O Projeto tem objetivo de fornecer um sistema que possibilite usuários a encontrar um local para que possam estudar para provas e concursos respondendo questões de multipla escolha ou de verdadeiro ou falso para isto.
-O Projeto visa reunir usuários que têm por objetivo estudar para provas sejam elas de concursos públicos ou até para testar seus conhecimentos em áreas de conhecimento distintas. A ideia é começar com áreas comuns a maioria dos estudates como Português, Matemática, Conhecimentos Gerais e outras áreas comuns na maioria dos concursos públicos e também áreas específicas para cada tipo de concurso público atráves de atualizações futuras no sistema.
-O sistema contará com uma plataforma gratuíta de serviço e um serviço de assinatura. Para o Serviço gratuito haverá uma limitação de questões a serem respondidas por dia. O serviço de assinatura não há esta restrição.
+O Projeto tem objetivo de fornecer um sistema que possibilite usuários a encontrar um local para que possam estudar para provas e concursos respondendo questões de múltipla escolha ou de verdadeiro ou falso para isto.
+
+O Projeto visa reunir usuários que têm por objetivo estudar para provas sejam elas de concursos públicos ou até para testar seus conhecimentos em áreas de conhecimento distintas. A ideia é começar com áreas comuns a maioria dos estudantes como Português, Matemática, Conhecimentos Gerais e outras áreas comuns na maioria dos concursos públicos e também áreas específicas para cada tipo de concurso público através de atualizações futuras no sistema.
+O sistema contará com uma plataforma gratuita de serviço e um serviço de assinatura. Para o Serviço gratuito haverá uma limitação de questões a serem respondidas por dia. O serviço de assinatura não há esta restrição.
 
 ## 1.2. Escopo
 
