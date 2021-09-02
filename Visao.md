@@ -76,8 +76,7 @@ O projeto possibilita os seguintes benefícios postados abaixo:
 
 ## 2.2. Descrição do Problema
 
-<Descrever de forma resumida sobre o problema a ser resolvido por este projeto, identificando os usuários afetados e o impacto causado pelo problema.>
-
+O Projeto visa resolver o problema de preparar o candidato para melhor rendimento em concursos públicos e para sua aprovação no concurso desejado. 
 
 
 # 3. Descrição dos Usuários
