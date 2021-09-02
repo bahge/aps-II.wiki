@@ -68,10 +68,11 @@ Vide Glossário do projeto.
 
 ## 2.1. Benefício do Projeto
 
-<Descrever os benefícios que o projeto trará ao cliente e demais envolvidos.>
+O projeto possibilita os seguintes benefícios postados abaixo:
 
-- ​	<Descrição do benefício 1>
-- ​	<Descrição do benefício 2> 
+-	Simulação do ambiente de realização de prova de concurso, com questões extraídas de concursos anteriores;
+-	Possibilidade de marcação de tempo para simular seu tempo na resolução de questões reais de concursos anteriores;
+-	Capacidade de treinar apenas matérias específicas ou até mesmo bancas de concursos específicas para se habituar ao tipo de questões exigidas por banca realizadora, maximizando o aprendizado e melhor se familiarizando ao ambiente de concurso público;
 
 ## 2.2. Descrição do Problema
 
