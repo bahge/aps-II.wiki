@@ -126,7 +126,7 @@ Esta seção descreve a visão geral das características do projeto **Ask me** 
 ## 5.1 Perspectiva do Produto
 Diagramas de Atividade
 
-![](https://github.com/bahge/aps-II/blob/main/start%20(1).jpg)
+![](https://github.com/bahge/aps-II/blob/main/start%20(4).jpg)
 
 
 
