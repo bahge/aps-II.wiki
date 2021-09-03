@@ -183,8 +183,8 @@ Diagramas de Atividade
 
 
 # 7. Características Não-Funcionais
-* O back-end deve ser desenvolvido em PHP;
-* O front-end deve ser desenvolvido com HTML e CSS;
+* RNF02: O back-end deve ser desenvolvido em PHP;
+* RNF02: O front-end deve ser desenvolvido com HTML e CSS;
 
 # 8. Aprovação
 
