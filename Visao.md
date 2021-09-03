@@ -134,13 +134,26 @@ Esta seção descreve a visão geral das características do projeto **Ask me** 
 <Especificar necessidades do usuário quanto ao controle de licença e instalação do software desenvolvido e que impactam no esforço de desenvolvimento>
 
 # 6. Características Funcionais
-RF01: O Usuário comum deve ser capaz de se cadastrar na aplicação usando os dados Nome, CPF, e-mail e senha;
-RF02: O cadastro de Usuário Comum deverá ser aberto a qualquer visitante do site;
+RF01: O Usuário Estudante deve ser capaz de se cadastrar na aplicação usando os dados Nome, CPF, e-mail e senha;
+RF02: O cadastro de Usuário Estudante deverá ser aberto a qualquer visitante do site;
 RF03: O Usuário Comum deve ser capaz de fazer login com o e-mail e senha cadastrados;
 RF04: O sistema deverá contar com um mecanismo de recuperação de senha para o caso de o usuário tê-lo esquecido;
-RF05: O Usuário Gestor deverá ser capaz de cadastrar questões;
-RF06: O Usuário Comum deverá ser capaz de resolver as questões cadastrados;
-RF07: O sistema deverá validar as questões e apresentar o resultado logo após a confirmação da resposta por parte do usuário
+RF05: O Usuário Administrador deverá ser capaz de cadastrar novos usuários usando os dados Nome, CPF, e-mail, senha e perfil (estudante/administrador);
+RF06: O Usuário Administrador deverá ser capaz de editar todos os dados, exceto a senha, dos usuários cadastrados;
+RF07: O Usuário Administrador deverá ser capaz de apagar usuários cadastrados;
+RF08: O Usuário Administrador deverá ser capaz de cadastrar novos assuntos usando os dados título e descrição;
+RF09: O Usuário Administrador deverá ser capaz de editar os dados do assunto cadastrados;
+RF10: O Usuário Administrador deverá ser capaz de apagar os assuntos cadastrados;
+RF11: O Usuário Administrador deverá ser capaz de cadastrar bancas usando os dados ano, cargo, banca(nome), disciplina, assunto;
+RF12: O Usuário Administrador deverá ser capaz de editar as bancas existentes;
+RF13: O Usuário Administrador deverá ser capaz de apagar as bancas existentes;
+RF14: O sistema deverá, quando uma banca for apagada, apagar todas as questões nela contidas;
+RF15: O Usuário Administrador deverá ser capaz de cadastrar questões de múltipla escolha usando os dados: questão, resposta correta, feedback da resposta correta, respostas incorretas (4);
+RF16: O Usuário Administrador deverá ser capaz de cadastrar questões verdadeiro/falso usando os dados: questão, resposta (verdadeiro, falso), feedback da reposta correta;
+RF17: O Usuário Administrador deverá ser capaz de editar questões cadastradas;
+RF18: O Usuário Administrador deverá ser capaz de apagar questões cadastradas;
+RF19: O Usuário Estudante deverá ser capaz de resolver as questões cadastradas;
+RF20: O sistema deverá validar as questões e apresentar o resultado logo após a confirmação da resposta por parte do usuário
 
 
 ## 6.1. <Nome da característica funcional>
