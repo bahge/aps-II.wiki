@@ -24,22 +24,23 @@
 
 # 1. Introdução
 
-O objetivo deste documento é a coleta, análise e definição das necessidades e características do **Ask me** em alto nível de abstração.
+O objetivo deste documento é a coleta, análise e definição das necessidades e características do **Mandala** em alto nível de abstração.
 O foco deste documento é identificar as necessidades dos stakeholders (patrocinadores do projeto) e usuários-alvo e o porquê delas existirem.
-O detalhamento de como o **Ask me** suprirá estas necessidades será realizado nas especificações de casos de uso e especificações suplementares.
+O detalhamento de como o **Mandala** suprirá estas necessidades será realizado nas especificações de casos de uso e especificações suplementares.
 
 
 
 ## 1.1. Visão estratégica
 
-O Projeto tem objetivo de fornecer um sistema que possibilite usuários a encontrar um local para que possam estudar para provas e concursos respondendo questões de múltipla escolha ou de verdadeiro ou falso para isto.
+O Projeto tem objetivo de fornecer um sistema que possibilite usuários a encontrar um ambiente para que possam estudar para provas e concursos respondendo questões de múltipla escolha ou de verdadeiro ou falso para isto.
 
 O Projeto visa reunir usuários que têm por objetivo estudar para provas sejam elas de concursos públicos ou até para testar seus conhecimentos em áreas de conhecimento distintas. A ideia é começar com áreas comuns a maioria dos estudantes como Português, Matemática, Conhecimentos Gerais e outras áreas comuns na maioria dos concursos públicos e também áreas específicas para cada tipo de concurso público através de atualizações futuras no sistema.
 O sistema contará com uma plataforma gratuita de serviço e um serviço de assinatura. Para o Serviço gratuito haverá uma limitação de questões a serem respondidas por dia. O serviço de assinatura não há esta restrição.
 
 ## 1.2. Escopo
+Será entregue ao final do desenvolvimento do projeto o software MANDALA, junto com um treinamento para os usuários que serão responsáveis por administrá-lo. 
+O projeto será organizado em módulos, sendo eles: Autenticação e cadastros de usuários, Parâmetros do sistema, Cadastro de questões, e Resolução de questões.
 
-<Descrever texto explicativo e estruturado sobre o escopo do projeto, sendo obrigatório sua aderência a Visão Estratégica. Identificar os módulos, funcionalidades e sistemas associados.>
 
 ## 1.3. Definições e Abreviaturas
 
@@ -71,12 +72,12 @@ Vide Glossário do projeto.
 O projeto possibilita os seguintes benefícios postados abaixo:
 
 -	Simulação do ambiente de realização de prova de concurso, com questões extraídas de concursos anteriores;
--	Possibilidade de marcação de tempo para simular seu tempo na resolução de questões reais de concursos anteriores;
--	Capacidade de treinar apenas matérias específicas ou até mesmo bancas de concursos específicas para se habituar ao tipo de questões exigidas por banca realizadora, maximizando o aprendizado e melhor se familiarizando ao ambiente de concurso público;
+-	Possibilidade de marcação de tempo para simular seu tempo na resolução de questões reais de concursos anteriores; [quest]
+-	Capacidade de treinar apenas matérias ou até bancas de concursos específicas para se habituar ao tipo de questões exigidas por banca realizadora, maximizando o aprendizado e melhor se familiarizando ao ambiente de concurso público;
 
 ## 2.2. Descrição do Problema
 
-O Projeto visa resolver o problema de preparar o candidato para melhor rendimento em concursos públicos e para sua aprovação no concurso desejado. 
+Uma dificuldade comum enfrentada por estudantes, sobretudo por “concurseiros” e “vestibulandos” é encontrar os bancos de questões das universidades. O Mandala pode solucionar o problema através da centralização dos bancos de questão, proporcionando, assim, um melhor rendimento em concursos públicos e para sua aprovação no concurso desejado. 
 
 
 # 3. Descrição dos Usuários
@@ -111,18 +112,10 @@ O Projeto visa resolver o problema de preparar o candidato para melhor rendiment
 
 # 4. Priorização das Necessidades
 
-<Lista dos problemas chaves, por ordem de prioridade, com as soluções existentes, percebidas pelo usuário, detalhando os seguintes tópicos de cada problema:
-
-Quais são as razões do problema?
-
-Como o problema está sendo resolvido atualmente?
-
-Quais soluções propostas para o problema?>
-
 | **Descrição da Necessidade (Problema)** | **Solução  Atual** | **Solução Proposta** |
 | --------------------------------------------------- | ----------------------------- | -------------------------------- |
-| A necessidade de ter um banco de questões para popular o sistema                                                    | Acumular questões retiradas de bancas aplicadoras de concursos                              |  Inserir manualmente as questões no banco de dados do sistema                                |
-|                                                     |                               |                                  |
+| A necessidade de ter um banco de questões para popular o sistema| Acumular questões retiradas de bancas aplicadoras de concursos |  Inserir manualmente as questões no banco de dados do sistema                             
+|Busca por bancos de questões| Majoritariamente os bancos são encontrados separadamente |Centralização dos bancos de questões|
 
 
 
@@ -132,7 +125,7 @@ Esta seção descreve a visão geral das características do projeto **Ask me** 
 
 ## 5.1 Perspectiva do Produto
 <Descrição geral - textual e gráfica, do produto, expressando relações internas e externas (integrações com outras aplicações). Pode-se apresentar o diagrama de contexto do produto. Por exemplo: ilustrar interações entre funcionalidades e integrações com aplicações>.
-<Exemplo 1> 
+![](https://github.com/bahge/aps-II/blob/main/start%20(1).jpg)
 
 
 
@@ -141,10 +134,14 @@ Esta seção descreve a visão geral das características do projeto **Ask me** 
 <Especificar necessidades do usuário quanto ao controle de licença e instalação do software desenvolvido e que impactam no esforço de desenvolvimento>
 
 # 6. Características Funcionais
+RF01: O Usuário comum deve ser capaz de se cadastrar na aplicação usando os dados Nome, CPF, e-mail e senha;
+RF02: O cadastro de Usuário Comum deverá ser aberto a qualquer visitante do site;
+RF03: O Usuário Comum deve ser capaz de fazer login com o e-mail e senha cadastrados;
+RF04: O sistema deverá contar com um mecanismo de recuperação de senha para o caso de o usuário tê-lo esquecido;
+RF05: O Usuário Gestor deverá ser capaz de cadastrar questões;
+RF06: O Usuário Comum deverá ser capaz de resolver as questões cadastrados;
+RF07: O sistema deverá validar as questões e apresentar o resultado logo após a confirmação da resposta por parte do usuário
 
-Esta seção define e descreve as características funcionais do <Nome do Projeto>. As características funcionais são capacidades necessárias ao sistema para que o mesmo possa atender a demanda funcional do usuário.
-
-<Como o documento de visão é revisado por diversos papéis durante o projeto, as funcionalidades devem ser descritas de forma resumida, permitindo o entendimento de todos, contudo as informações devem ser necessárias o suficiente para a modelagem de casos de uso. Tais funcionalidades devem fornecer a base fundamental para identificar as operações, definição do produto, gerência de escopo e gerência do projeto, sob um ponto de vista externo. Cada funcionalidade será explicada detalhadamente na modelagem de casos de uso.>
 
 ## 6.1. <Nome da característica funcional>
 
