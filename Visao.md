@@ -136,7 +136,7 @@ Esta seção descreve a visão geral das características do projeto **Ask me** 
 # 6. Características Funcionais
 * RF01: O Usuário Estudante deve ser capaz de se cadastrar na aplicação usando os dados Nome, CPF, e-mail e senha;
 * RF02: O cadastro de Usuário Estudante deverá ser aberto a qualquer visitante do site;
-* RF03: O Usuário Comum deve ser capaz de fazer login com o e-mail e senha cadastrados;
+* RF03: O Usuário Estudante deve ser capaz de fazer login com o e-mail e senha cadastrados;
 * RF04: O sistema deverá contar com um mecanismo de recuperação de senha para o caso de o usuário tê-lo esquecido;
 * RF05: O Usuário Administrador deverá ser capaz de cadastrar novos usuários usando os dados Nome, CPF, e-mail, senha e perfil (estudante/administrador);
 * RF06: O Usuário Administrador deverá ser capaz de editar todos os dados, exceto a senha, dos usuários cadastrados;
