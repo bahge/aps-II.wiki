@@ -161,7 +161,8 @@ Diagramas de Atividade
 
 <Descrição da funcionalidade e operações necessárias para executar a característica funcional>
 
-### 6.1.1 Funcionalidade: <nome da funcionalidade>
+### 6.1.1 Funcionalidade: 
+<nome da funcionalidade>
 
 #### 6.1.1.1 Operação: <nome da operação>
 
