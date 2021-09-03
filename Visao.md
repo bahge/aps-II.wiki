@@ -168,10 +168,8 @@ RF07: O sistema deverá validar as questões e apresentar o resultado logo após
 
 
 # 7. Características Não-Funcionais
-
-Esta seção define e descreve as características não-funcionais do <Nome do Projeto>.
-
-<Descrever de forma resumida, os requisitos não-funcionais do projeto>
+* O back-end deve ser desenvolvido em PHP;
+* O front-end deve ser desenvolvido com HTML e CSS;
 
 # 8. Aprovação
 
