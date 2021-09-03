@@ -124,7 +124,8 @@ Uma dificuldade comum enfrentada por estudantes, sobretudo por “concurseiros�
 Esta seção descreve a visão geral das características do projeto **Ask me** (textual e gráfica), expressando relação entre funcionalidades e interfaces com as aplicações <Nomes das aplicações externas, caso exista>.
 
 ## 5.1 Perspectiva do Produto
-<Descrição geral - textual e gráfica, do produto, expressando relações internas e externas (integrações com outras aplicações). Pode-se apresentar o diagrama de contexto do produto. Por exemplo: ilustrar interações entre funcionalidades e integrações com aplicações>.
+Diagramas de Atividade
+
 ![](https://github.com/bahge/aps-II/blob/main/start%20(1).jpg)
 
 
