@@ -46,23 +46,6 @@ O projeto será organizado em módulos, sendo eles: Autenticação e cadastros d
 
 Vide Glossário do projeto.
 
-## 1.4. Referências
-
-<Identificar os documentos utilizados como referência para a definição do projeto.>
-
-<Reportar as referências: existentes; existentes mais com necessidade de atualização; e a serem criadas sob demanda deste projeto > 
-
-
-
-| Nome do Documento de Referência | Data da Criação | Autor | Situação Atual |
-| ------------------------------- | --------------- | ----- | -------------- |
-| <nome do documento> <Leis, Portarias, Convênios, Atas> | <dd/mm/aaaa> <em caso de referência a ser criada, não informar data> | <Identificação do autor> | <Expressar segundo legenda abaixo> |
-| <nome do documento> <Leis, Portarias, Convênios, Atas...> | <dd/mm/aaaa> <em caso de referência a ser criada, não informar data> | <Identificação do autor> | <Expressar segundo legenda abaixo> |
-
-<small>Legenda de Situação: (1) Referência existente; (2) Referência existente, mas com necessidade de atualização; (3) Referência deve ser criada sob demanda deste projeto.</small>
-
-
-
 
 
 # 2. Posicionamento
