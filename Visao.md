@@ -78,13 +78,11 @@ Uma dificuldade comum enfrentada por estudantes, sobretudo por “concurseiros�
 
 ## 3.2. Ambiente do Usuário
 
-<Detalhar o ambiente de trabalho do usuário. Sugestões:
+<No ambiente de usuário teremos as seguintes características:
 
-- ​	Descrever variáveis como número de pessoas necessárias para executar a função e se este número pode sofrer alteração.
-- ​	Descrever o número de pessoas envolvidas para a tarefa primordial do sistema.
-- ​	Descrever tempo para conclusão das tarefas primordiais.  
-- ​	Descrever as plataformas utilizadas.
-- ​	Citar aplicações que são utilizadas atualmente e citar aplicações que deverão ser integradas com o sistema proposto (se existirem).>
+- ​	Área de cadastro e login.
+- ​	Área de busca de questões para responder.
+- ​	Área para responder as questões, as quais serão informadas se a tentativa foi bem sucedida ou mal sucedida.>
 
 | **Característica** | **Ambiente Atual** | **Ambiente Proposto**                     |
 | ------------------------------------------------------- | -------------------------------------------------- | ----------------------------------------------------- |
@@ -104,7 +102,7 @@ Uma dificuldade comum enfrentada por estudantes, sobretudo por “concurseiros�
 
 # 5. Visão Geral do Produto
 
-Esta seção descreve a visão geral das características do projeto **Ask me** (textual e gráfica), expressando relação entre funcionalidades e interfaces com as aplicações <Nomes das aplicações externas, caso exista>.
+Esta seção descreve a visão geral das características do projeto **Mandalla** (textual e gráfica), expressando relação entre funcionalidades e interfaces com as aplicações <Nomes das aplicações externas, caso exista>.
 
 ## 5.1 Perspectiva do Produto
 Diagramas de Atividade
