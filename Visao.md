@@ -35,7 +35,7 @@ O detalhamento de como o **Mandala** suprirá estas necessidades será realizado
 O Projeto tem objetivo de fornecer um sistema que possibilite usuários a encontrar um ambiente para que possam estudar para provas e concursos respondendo questões de múltipla escolha ou de verdadeiro ou falso para isto.
 
 O Projeto visa reunir usuários que têm por objetivo estudar para provas sejam elas de concursos públicos ou até para testar seus conhecimentos em áreas de conhecimento distintas. A ideia é começar com áreas comuns a maioria dos estudantes como Português, Matemática, Conhecimentos Gerais e outras áreas comuns na maioria dos concursos públicos e também áreas específicas para cada tipo de concurso público através de atualizações futuras no sistema.
-O sistema contará com uma plataforma gratuita de serviço e um serviço de assinatura. Para o Serviço gratuito haverá uma limitação de questões a serem respondidas por dia. O serviço de assinatura não há esta restrição.
+O sistema contará com uma plataforma gratuita de serviço. Este serviço gratuito não haverá uma limitação de questões a serem respondidas por dia.
 
 ## 1.2. Escopo
 Será entregue ao final do desenvolvimento do projeto o software MANDALA, junto com um treinamento para os usuários que serão responsáveis por administrá-lo. 
