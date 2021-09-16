@@ -24,9 +24,9 @@
 
 # 1. Introdução
 
-O objetivo deste documento é a coleta, análise e definição das necessidades e características do **Mandala** em alto nível de abstração.
+O objetivo deste documento é a coleta, análise e definição das necessidades e características do **Mandalla** em alto nível de abstração.
 O foco deste documento é identificar as necessidades dos stakeholders (patrocinadores do projeto) e usuários-alvo e o porquê delas existirem.
-O detalhamento de como o **Mandala** suprirá estas necessidades será realizado nas especificações de casos de uso e especificações suplementares.
+O detalhamento de como o **Mandalla** suprirá estas necessidades será realizado nas especificações de casos de uso e especificações suplementares.
 
 
 
