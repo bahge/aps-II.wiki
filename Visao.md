@@ -78,16 +78,11 @@ Uma dificuldade comum enfrentada por estudantes, sobretudo por “concurseiros�
 
 ## 3.2. Ambiente do Usuário
 
-<No ambiente de usuário teremos as seguintes características:
+No ambiente de usuário teremos as seguintes áreas:
 
 - ​	Área de cadastro e login.
 - ​	Área de busca de questões para responder.
-- ​	Área para responder as questões, as quais serão informadas se a tentativa foi bem sucedida ou mal sucedida.>
-
-| **Característica** | **Ambiente Atual** | **Ambiente Proposto**                     |
-| ------------------------------------------------------- | -------------------------------------------------- | ----------------------------------------------------- |
-| <Descrição da característica do ambiente> | <Estado atual da característica> | <Estado proposto da característica> |
-|                                                         |                                                    |                                                       |
+- ​	Área para responder as questões, as quais serão informadas se a tentativa foi bem sucedida ou mal sucedida.
 
 
 
