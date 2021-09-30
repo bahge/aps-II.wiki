@@ -20,7 +20,7 @@ Este caso de uso se refere à função de exclusão de usuário;
 
 
 #### 4.3. Fluxos de Exceção
-* _FE3.	(FP5) Erros técnicos_: Se, ao excluir os dados, apresentar algum erro não descrito acima, o sistema deve exibir a mensagem “Ops... não foi possível excluir o usuário. Tente mais uma vez”. Retorna-se ao FP1;
+* _FE1.	(FP5) Erros técnicos_: Se, ao excluir os dados, apresentar algum erro não descrito acima, o sistema deve exibir a mensagem “Ops... não foi possível excluir o usuário. Tente mais uma vez”. Retorna-se ao FP1;
 ### 4. Pós- condições
 •	Atualização dos dados no Banco de Dados
 
