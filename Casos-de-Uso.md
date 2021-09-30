@@ -1,3 +1,7 @@
 ![](https://github.com/bahge/aps-II/blob/main/Docs/apsii1.drawio.png)
 
-# # Especificações
+## Especificações
+
+* [UC01: Usuário Estudante Inserir Usuário](https://github.com/bahge/aps-II/wiki/UC01:-Usu%C3%A1rio-Estudante---Inserir-Usu%C3%A1rio)
+* [UC02: Usuário Administrador Inserir Usuário](https://github.com/bahge/aps-II/wiki/UC02:-Usu%C3%A1rio-Administrador---Inserir-Usu%C3%A1rio)
+* [UC03: Usuário Administrador Alterar usuário](https://github.com/bahge/aps-II/wiki/UC03:-Usu%C3%A1rio-Administrador---Alterar-usu%C3%A1rio)
