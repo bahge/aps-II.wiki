@@ -73,7 +73,7 @@ Os requisitos a serem contemplados no projeto:
 ### 2.14. Endereço (AddressModel)
 
 ### 2.15. Autenticador(Auth)
-*   **2.15.1. Verificar o nível do usuário:** <br/> É realizado uma verificação se o usuário é administrador. Caso contrário, não lhe será cedido os privilégios de administrado.
+*   **2.15.1. Verificar o nível do usuário:** <br/> É realizado uma verificação se o usuário é administrador. Caso contrário, não lhe será cedido os privilégios de administrador.
 
 ### 2.16. Email(Email)
 *   **2.16.1. Recuperação de senha:**
