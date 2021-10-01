@@ -60,7 +60,7 @@ Os requisitos a serem contemplados no projeto:
 
 ### 2.11. Disciplina (DisciplineModel)
 *   **2.11.1. : Cadastrar disciplina**
-*   **2.11.2. : Listar disciplina*
+*   **2.11.2. : Listar disciplina**
 *   **2.11.3. : Editar disciplina**
 *   **2.11.4. : Excluir disciplina**
 
