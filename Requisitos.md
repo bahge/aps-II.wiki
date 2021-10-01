@@ -53,24 +53,34 @@ Os requisitos a serem contemplados no projeto:
 *   **2.9.1. Avaliação do software:**
 
 ### 2.10. Prova (ExamModel)
-*   **2.10.1. : Nova prova**
-*   **2.10.2. : Listar prova**
-*   **2.10.3. : Editar prova**
-*   **2.10.4. : Excluir prova**
+*   **2.10.1. Nova prova:**
+*   **2.10.2. Listar prova:**
+*   **2.10.3. Editar prova:**
+*   **2.10.4. Excluir prova:**
 
 ### 2.11. Disciplina (DisciplineModel)
-*   **2.11.1. : Cadastrar disciplina**
-*   **2.11.2. : Listar disciplina**
-*   **2.11.3. : Editar disciplina**
-*   **2.11.4. : Excluir disciplina**
+*   **2.11.1. Cadastrar disciplina:**
+*   **2.11.2. Listar disciplina:**
+*   **2.11.3. Editar disciplina:**
+*   **2.11.4. Excluir disciplina:**
 
 ### 2.12. Comentário (CommentsModel)
-*   **2.12.1. : Realizar comentário**
+*   **2.12.1.Realizar comentário:**
 
 ### 2.13. Resposta (AnswersModel)
-*   **2.13.1. : Responder questão**
+*   **2.13.1. Responder questão:**
 
 ### 2.14. Endereço (AddressModel)
+
+### 2.15. Autenticador(Auth)
+*   **2.15.1. Verificar o nível do usuário:** <br/> É realizado uma verificação se o usuário é administrador. Caso contrário, não lhe será cedido os privilégios de administrado.
+
+### 2.16. Email(Email)
+*   **2.16.1. Recuperação de senha:**
+*   **2.16.2. Inserção de senha nova:**
+*   **2.16.3. Envio de email:**
+
+
 
 
 
