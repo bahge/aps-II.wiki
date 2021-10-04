@@ -27,3 +27,4 @@
 * [UC16: Usuário Administrador Alterar questão](https://github.com/bahge/aps-II/wiki/UC16:-Usu%C3%A1rio-Administrador---Alterar-quest%C3%A3o)
 * [UC17: Usuário Administrador Listar questões](https://github.com/bahge/aps-II/wiki/UC17:-Usu%C3%A1rio-Administrador---Listar-quest%C3%B5es)
 * [UC18: Usuário Administrador Excluir questão](https://github.com/bahge/aps-II/wiki/UC18:-Usu%C3%A1rio-Administrador---Excluir-quest%C3%A3o)
+* [UC19: Usuário Estudante Responder questões](https://github.com/bahge/aps-II/wiki/UC19:-Usu%C3%A1rio-Estudante---Responder-quest%C3%B5es)
