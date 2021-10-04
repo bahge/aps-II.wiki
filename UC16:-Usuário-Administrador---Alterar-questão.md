@@ -20,6 +20,6 @@
 * _FE1.	(FP3) Campo obrigatório_: Se o usuário deixar em branco algum campo obrigatório, o sistema exibe a mensagem “O campo <nome do campo> é obrigatório. Retorna-se ao FP1;
 
 ### 4. Pós- condições
-* Inclusão dos dados no Banco de Dados
+* Alteração dos dados no Banco de Dados
 
 
