@@ -12,4 +12,4 @@
 
 ### Assuntos
 * [UC07: Usuário Administrador Inserir assunto](https://github.com/bahge/aps-II/wiki/UC07:-Usu%C3%A1rio-Administrador---Inserir-assunto)
-* [UC08: Usuário Administrador Alterar assunto](https://github.com/bahge/aps-II/wiki/UC08:-Usu%C3%A1rio-Administrador---Alterar-assunto)
+* [UC08: Usuário Administrador Alterar assunto](https://github.com/bahge/aps-II/wiki/UC08:-Usu%C3%A1rio-Administrador----Alterar-assunto)
