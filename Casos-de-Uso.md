@@ -13,3 +13,12 @@
 ### Assuntos
 * [UC07: Usuário Administrador Inserir assunto](https://github.com/bahge/aps-II/wiki/UC07:-Usu%C3%A1rio-Administrador---Inserir-assunto)
 * [UC08: Usuário Administrador Alterar assunto](https://github.com/bahge/aps-II/wiki/UC08:-Usu%C3%A1rio-Administrador----Alterar-assunto)
+* [UC09: Usuário Administrador Listar assunto](https://github.com/bahge/aps-II/wiki/UC09:-Usu%C3%A1rio-Administrador---Listar-assunto)
+* [UC10: Usuário Administrador Excluir assunto](https://github.com/bahge/aps-II/wiki/UC10:-Usu%C3%A1rio-Administrador---Excluir-assunto)
+
+### Bancas
+* [UC11: Usuário Administrador Inserir banca](https://github.com/bahge/aps-II/wiki/UC11:-Usu%C3%A1rio-Administrador---Inserir-banca)
+* [UC12: Usuário Administrador Alterar banca](https://github.com/bahge/aps-II/wiki/UC12:-Usu%C3%A1rio-Administrador---Alterar-banca)
+* [UC13: Usuário Administrador Listar bancas](https://github.com/bahge/aps-II/wiki/UC13:-Usu%C3%A1rio-Administrador---Listar-bancas)
+* [UC14: Usuário Administrador Excluir banca](https://github.com/bahge/aps-II/wiki/UC14:-Usu%C3%A1rio-Administrador---Excluir-banca)
+
