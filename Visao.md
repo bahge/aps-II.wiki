@@ -69,11 +69,8 @@ Uma dificuldade comum enfrentada por estudantes, sobretudo por “concurseiros�
 
 | Papel na Organização | **Entidade Representada / Descrição das Atividades** | **Papel no Projeto / Papel que o representa no Projeto** |
 | ------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |
-| <tipo do papel na organização> | <Descrição de que entidade o usuário gestor está representando no contexto do desenvolvimento do projeto> | <Descrição do papel do usuário gestor no processo de desenvolvimento> |
-| <tipo do papel na organização> | <Descrição das atividades que o usuário executará no sistema> | <Usuário envolvido no projeto que representa este usuário> |
-
-<Neste espaço, deverá ser detalhado tanto as informações de usuários do tipo gestor, como de usuário final. Para os usuários que não participam diretamente no projeto, informar o papel que o representa.>
-
+| Gestor | Cadastrar usuários, assuntos, bancas e questões | Apresentar todo o fluxo operacional e regras de negócio |
+| Estudante | Responder as questões. No projeto, precisamos dele para obter feedback | Público-alvo |
 
 
 ## 3.2. Ambiente do Usuário
@@ -97,18 +94,13 @@ No ambiente de usuário teremos as seguintes áreas:
 
 # 5. Visão Geral do Produto
 
-Esta seção descreve a visão geral das características do projeto **Mandalla** (textual e gráfica), expressando relação entre funcionalidades e interfaces com as aplicações <Nomes das aplicações externas, caso exista>.
+Esta seção descreve a visão geral das características do projeto **Mandalla** (textual e gráfica), expressando relação entre funcionalidades e interfaces com as aplicações.
 
 ## 5.1 Perspectiva do Produto
 Diagramas de Atividade
 
 ![](https://github.com/bahge/aps-II/blob/main/start%20(4).jpg)
 
-
-
-## 5.2Licença e Instalação
-
-<Especificar necessidades do usuário quanto ao controle de licença e instalação do software desenvolvido e que impactam no esforço de desenvolvimento>
 
 # 6. Características Funcionais
 * RF01: O Usuário Estudante deve ser capaz de se cadastrar na aplicação usando os dados Nome, CPF, e-mail e senha;
@@ -131,32 +123,6 @@ Diagramas de Atividade
 * RF18: O Usuário Administrador deverá ser capaz de apagar questões cadastradas;
 * RF19: O Usuário Estudante deverá ser capaz de resolver as questões cadastradas;
 * RF20: O sistema deverá validar as questões e apresentar o resultado logo após a confirmação da resposta por parte do usuário
-
-
-## 6.1. <Nome da característica funcional>
-
-<Descrição da funcionalidade e operações necessárias para executar a característica funcional>
-
-### 6.1.1 Funcionalidade: 
-<nome da funcionalidade>
-
-#### 6.1.1.1 Operação: <nome da operação>
-
-**Impacto**: <criação ou atualização ou exclusão>
-
-#### 6.1.1.2 Operação: <nome da operação>
-
-**Impacto**: <criação ou atualização ou exclusão>
-
-#### 6.1.1.3 Operação: <nome da operação>
-
-**Impacto**: <criação ou atualização ou exclusão>
-
-#### 6.1.1.4 Operação: <nome da operação>
-
-**Impacto**: <criação ou atualização ou exclusão>
-
-
 
 # 7. Características Não-Funcionais
 * RNF02: O back-end deve ser desenvolvido em PHP;
