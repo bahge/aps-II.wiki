@@ -77,7 +77,7 @@ Os requisitos a serem contemplados no projeto:
 ### 2.16. Email(Email)
 *   **2.16.1. Recuperação de senha:** Consite em o usuário realizar a mudança da senha atual por meio de uma validação realizada no email do usuário. Após abrir o email gerado pelo sistema, o usuário será capaz de alterar a sua senha.
 *   **2.16.2. Inserção de senha nova:** Consite em o usuário realizar a mudança da senha atual, após o login realizado com sucesso.
-*   **2.16.3. Envio de email:** 
+*   **2.16.3. Envio de email:** é o serviço de envio de e-mail interno da plataforma, para uso em envio de mailmessage ou mailmarketing.
 
 
 
